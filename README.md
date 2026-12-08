@@ -1,2 +1,1 @@
-# Self-made Blender weapon model
-
+Find the right hand side "Releases" and then click into the "Acheron's Tachi" folder then download this "Acheron's Tachi.zip" folder and then unzip it, open the "03 Final version" folder and then open the "Final Version.blend" file
